@@ -1,0 +1,8 @@
+POST http://localhost:8080/api/cuentas
+Content-Type: application/json
+
+{
+  "numeroCuenta": "1002003001",
+  "titular": "Richard Montoya",
+  "saldoInicial": 50000.00
+}
